@@ -6,10 +6,9 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center">
-                <i className="fas fa-shield-alt text-white text-xl"></i>
+              <div className="w-90 h-auto  flex items-center justify-center">
+                <img src="/logo - DARK.png" alt="Azaz insurance Logo" />
               </div>
-              <span className="text-2xl font-bold text-blue-400">AZAZ Insurance</span>
             </div>
             <p className="text-gray-400 mb-6 max-w-md">
               Protecting what matters most to you and your family. Comprehensive insurance 

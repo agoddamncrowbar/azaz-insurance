@@ -10,7 +10,7 @@ const Header = () => {
           {/* Logo */}
           <div className="flex items-center space-x-2">
             <img 
-              src="/logo.jpg" 
+              src="/logo.png" 
               alt="AZAZ Insurance Logo" 
               className="w-40 h-18 object-contain"
               onError={(e) => {
