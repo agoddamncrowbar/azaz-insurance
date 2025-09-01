@@ -13,7 +13,7 @@ const About = () => {
             
             <div className="space-y-4">
               <div className="flex items-start space-x-4">
-                <div className="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mt-1">
+                <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-1">
                   <i className="fas fa-award text-white text-sm"></i>
                 </div>
                 <div>
@@ -23,7 +23,7 @@ const About = () => {
               </div>
               
               <div className="flex items-start space-x-4">
-                <div className="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mt-1">
+                <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-1">
                   <i className="fas fa-clock text-white text-sm"></i>
                 </div>
                 <div>
@@ -33,7 +33,7 @@ const About = () => {
               </div>
               
               <div className="flex items-start space-x-4">
-                <div className="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mt-1">
+                <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mt-1">
                   <i className="fas fa-shield-alt text-white text-sm"></i>
                 </div>
                 <div>
@@ -43,7 +43,7 @@ const About = () => {
               </div>
             </div>
             
-            <button className="bg-green-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-700 transition duration-300">
+            <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition duration-300">
               <i className="fas fa-phone mr-2"></i>
               Contact Us Today
             </button>
@@ -52,21 +52,21 @@ const About = () => {
           <div className="grid grid-cols-2 gap-6">
             <div className="space-y-6">
               <div className="bg-white p-6 rounded-xl shadow-lg text-center">
-                <div className="text-3xl font-bold text-green-600 mb-2">10K+</div>
+                <div className="text-3xl font-bold text-blue-600 mb-2">10K+</div>
                 <div className="text-gray-600">Happy Clients</div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-lg text-center">
-                <div className="text-3xl font-bold text-green-600 mb-2">15+</div>
+                <div className="text-3xl font-bold text-blue-600 mb-2">15+</div>
                 <div className="text-gray-600">Years Experience</div>
               </div>
             </div>
             <div className="space-y-6 pt-12">
               <div className="bg-white p-6 rounded-xl shadow-lg text-center">
-                <div className="text-3xl font-bold text-green-600 mb-2">98%</div>
+                <div className="text-3xl font-bold text-blue-600 mb-2">98%</div>
                 <div className="text-gray-600">Claims Approved</div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-lg text-center">
-                <div className="text-3xl font-bold text-green-600 mb-2">24/7</div>
+                <div className="text-3xl font-bold text-blue-600 mb-2">24/7</div>
                 <div className="text-gray-600">Support</div>
               </div>
             </div>

@@ -60,9 +60,9 @@ const Hero = () => {
 
       {/* Animated floating elements */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/4 left-10 w-4 h-4 bg-green-400/30 rounded-full animate-pulse"></div>
+        <div className="absolute top-1/4 left-10 w-4 h-4 bg-blue-400/30 rounded-full animate-pulse"></div>
         <div className="absolute top-1/3 right-20 w-6 h-6 bg-white/20 rounded-full animate-bounce" style={{animationDelay: '1s'}}></div>
-        <div className="absolute bottom-1/4 left-1/4 w-3 h-3 bg-green-300/40 rounded-full animate-ping" style={{animationDelay: '2s'}}></div>
+        <div className="absolute bottom-1/4 left-1/4 w-3 h-3 bg-blue-300/40 rounded-full animate-ping" style={{animationDelay: '2s'}}></div>
         <div className="absolute bottom-1/3 right-1/3 w-5 h-5 bg-white/15 rounded-full animate-pulse" style={{animationDelay: '3s'}}></div>
       </div>
 
@@ -75,7 +75,7 @@ const Hero = () => {
             <div className="space-y-6">
               <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight drop-shadow-2xl">
                 Protect What 
-                <span className="text-green-400 animate-pulse"> Matters</span> Most
+                <span className="text-blue-400 animate-pulse"> Matters</span> Most
               </h1>
               <p className="text-xl md:text-2xl text-gray-100 leading-relaxed drop-shadow-lg">
                 Comprehensive insurance solutions tailored for your life, business, and future. 
@@ -84,7 +84,7 @@ const Hero = () => {
             </div>
             
             <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
-              <button className="group bg-green-500 text-white px-10 py-5 rounded-xl text-lg font-bold hover:bg-green-600 transition-all duration-300 shadow-2xl hover:shadow-green-500/25 hover:scale-105 transform">
+              <button className="group bg-blue-500 text-white px-10 py-5 rounded-xl text-lg font-bold hover:bg-blue-600 transition-all duration-300 shadow-2xl hover:shadow-blue-500/25 hover:scale-105 transform">
                 <i className="fas fa-calculator mr-3 group-hover:animate-bounce"></i>
                 Get Free Quote
               </button>
@@ -102,7 +102,7 @@ const Hero = () => {
                   onClick={() => handleImageChange(index)}
                   className={`w-4 h-4 rounded-full transition-all duration-300 ${
                     index === currentImage 
-                      ? 'bg-green-400 scale-125' 
+                      ? 'bg-blue-400 scale-125' 
                       : 'bg-white/50 hover:bg-white/80'
                   }`}
                 />
@@ -118,7 +118,7 @@ const Hero = () => {
               <div className="space-y-8">
                 <div className="text-center pb-4">
                   <h3 className="text-2xl font-bold text-gray-800 mb-2">Our Services</h3>
-                  <div className="w-16 h-1 bg-green-500 mx-auto rounded-full"></div>
+                  <div className="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
                 </div>
                 
                 {[
@@ -129,24 +129,24 @@ const Hero = () => {
                 ].map((service, index) => (
                   <div 
                     key={index}
-                    className="group flex items-center space-x-6 p-4 rounded-xl hover:bg-green-50 transition-all duration-300 cursor-pointer transform hover:translate-x-2"
+                    className="group flex items-center space-x-6 p-4 rounded-xl hover:bg-blue-50 transition-all duration-300 cursor-pointer transform hover:translate-x-2"
                     style={{animationDelay: service.delay}}
                   >
-                    <div className="w-16 h-16 bg-gradient-to-br from-green-400 to-green-600 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
+                    <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
                       <i className={`fas ${service.icon} text-white text-2xl`}></i>
                     </div>
-                    <span className="text-gray-800 font-semibold text-lg group-hover:text-green-600 transition-colors duration-300">
+                    <span className="text-gray-800 font-semibold text-lg group-hover:text-blue-600 transition-colors duration-300">
                       {service.label}
                     </span>
                     <div className="flex-1"></div>
-                    <i className="fas fa-arrow-right text-gray-400 group-hover:text-green-500 group-hover:translate-x-2 transition-all duration-300"></i>
+                    <i className="fas fa-arrow-right text-gray-400 group-hover:text-blue-500 group-hover:translate-x-2 transition-all duration-300"></i>
                   </div>
                 ))}
               </div>
             </div>
 
             {/* Floating stats cards */}
-            <div className="absolute -top-6 -right-6 bg-green-500 text-white p-4 rounded-2xl shadow-xl animate-bounce">
+            <div className="absolute -top-6 -right-6 bg-blue-500 text-white p-4 rounded-2xl shadow-xl animate-bounce">
               <div className="text-center">
                 <div className="text-2xl font-bold">1000+</div>
                 <div className="text-sm opacity-90">Happy Clients</div>
@@ -155,7 +155,7 @@ const Hero = () => {
             
             <div className="absolute -bottom-6 -left-6 bg-white text-gray-800 p-4 rounded-2xl shadow-xl animate-pulse">
               <div className="text-center">
-                <div className="text-2xl font-bold text-green-600">24/7</div>
+                <div className="text-2xl font-bold text-blue-600">24/7</div>
                 <div className="text-sm">Support</div>
               </div>
             </div>

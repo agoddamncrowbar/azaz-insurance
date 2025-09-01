@@ -42,7 +42,7 @@ const Services = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {services.map((service, index) => (
             <div key={index} className="bg-gray-50 rounded-xl p-6 hover:shadow-xl transition duration-300 group">
-              <div className="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition duration-300">
+              <div className="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition duration-300">
                 <i className={`${service.icon} text-white text-2xl`}></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">{service.title}</h3>
@@ -50,12 +50,12 @@ const Services = () => {
               <ul className="space-y-2">
                 {service.features.map((feature, idx) => (
                   <li key={idx} className="flex items-center text-sm text-gray-600">
-                    <i className="fas fa-check text-green-600 mr-2"></i>
+                    <i className="fas fa-check text-blue-600 mr-2"></i>
                     {feature}
                   </li>
                 ))}
               </ul>
-              <button className="mt-6 text-green-600 font-semibold hover:text-green-700 transition duration-300">
+              <button className="mt-6 text-blue-600 font-semibold hover:text-blue-700 transition duration-300">
                 Learn More <i className="fas fa-arrow-right ml-1"></i>
               </button>
             </div>

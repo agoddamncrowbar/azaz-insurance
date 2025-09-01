@@ -10,9 +10,9 @@ const Header = () => {
           {/* Logo */}
           <div className="flex items-center space-x-2">
             <img 
-              src="/azaz.png" 
+              src="/logo.jpg" 
               alt="AZAZ Insurance Logo" 
-              className="w-40 h-15 object-contain"
+              className="w-40 h-18 object-contain"
               onError={(e) => {
                 // Fallback to SVG if PNG fails
                 e.target.src = "/azaz.svg";
@@ -23,25 +23,25 @@ const Header = () => {
                 };
               }}
             />
-            <div className="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center" style={{display: 'none'}}>
+            <div className="w-10 h-10 bg-blue-800 rounded-full flex items-center justify-center" style={{display: 'none'}}>
               <i className="fas fa-shield-alt text-white text-xl"></i>
             </div>
             
           </div>
           {/* Desktop Navigation */}
           <nav className="hidden md:flex space-x-8">
-            <a href="#home" className="text-gray-700 hover:text-green-600 font-medium transition duration-300">Home</a>
-            <a href="#services" className="text-gray-700 hover:text-green-600 font-medium transition duration-300">Services</a>
-            <a href="#about" className="text-gray-700 hover:text-green-600 font-medium transition duration-300">About</a>
-            <a href="#contact" className="text-gray-700 hover:text-green-600 font-medium transition duration-300">Contact</a>
+            <a href="#home" className="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Home</a>
+            <a href="#services" className="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Services</a>
+            <a href="#about" className="text-gray-700 hover:text-blue-600 font-medium transition duration-300">About</a>
+            <a href="#contact" className="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Contact</a>
           </nav>
           {/* Contact Info */}
           <div className="hidden lg:flex items-center space-x-4">
             <div className="flex items-center space-x-2 text-gray-600">
-              <i className="fas fa-phone text-green-600"></i>
+              <i className="fas fa-phone text-blue-600"></i>
               <span className="text-sm">+254703797714</span>
             </div>
-            <button className="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition duration-300">
+            <button className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition duration-300">
               Get Quote
             </button>
           </div>
@@ -57,12 +57,12 @@ const Header = () => {
         {isMenuOpen && (
           <div className="md:hidden bg-white border-t">
             <nav className="flex flex-col py-4 space-y-4">
-              <a href="#home" className="text-gray-700 hover:text-green-600 font-medium px-4">Home</a>
-              <a href="#services" className="text-gray-700 hover:text-green-600 font-medium px-4">Services</a>
-              <a href="#about" className="text-gray-700 hover:text-green-600 font-medium px-4">About</a>
-              <a href="#contact" className="text-gray-700 hover:text-green-600 font-medium px-4">Contact</a>
+              <a href="#home" className="text-gray-700 hover:text-blue-600 font-medium px-4">Home</a>
+              <a href="#services" className="text-gray-700 hover:text-blue-600 font-medium px-4">Services</a>
+              <a href="#about" className="text-gray-700 hover:text-blue-600 font-medium px-4">About</a>
+              <a href="#contact" className="text-gray-700 hover:text-blue-600 font-medium px-4">Contact</a>
               <div className="px-4 pt-2 border-t">
-                <button className="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition duration-300 w-full">
+                <button className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition duration-300 w-full">
                   Get Quote
                 </button>
               </div>
