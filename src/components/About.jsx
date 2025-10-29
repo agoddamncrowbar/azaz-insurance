@@ -43,10 +43,10 @@ const About = () => {
               </div>
             </div>
             
-            <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition duration-300">
+            <a href='/contact' className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition duration-300">
               <i className="fas fa-phone mr-2"></i>
               Contact Us Today
-            </button>
+            </a>
           </div>
           
           <div className="grid grid-cols-2 gap-6">

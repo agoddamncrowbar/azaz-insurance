@@ -1,47 +1,27 @@
-import React from 'react';
-import Header from './components/Header.jsx';
-import Hero from './components/Hero.jsx';
-import Services from './components/Services.jsx';
-import About from './components/About.jsx';
-import Contact from './components/Contact.jsx';
-import Footer from './components/Footer.jsx';
+import Home from './pages/index.jsx';
+import HomeInsurance from './pages/HomeInsurance.jsx';
+import AutoInsurance from './pages/AutoInsurance.jsx';
+import LifeInsurance from './pages/LifeInsurance.jsx';
+import BusinessInsurance from './pages/BusinessInsurance.jsx';
+import FAQ from './pages/FAQ.jsx';
+import Contact from './pages/Contact.jsx';
+import About from './pages/About.jsx';
+import { Route, Routes, BrowserRouter } from 'react-router-dom';
 
 const App = () => {
   return (
-    <div className="App">
-      {/* Font Awesome and Google Fonts */}
-      <link 
-        rel="stylesheet" 
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-      />
-      <link 
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" 
-        rel="stylesheet"
-      />
-      
-      <style>
-        {`
-          * {
-            font-family: 'Inter', sans-serif;
-          }
-          
-          html {
-            scroll-behavior: smooth;
-          }
-          
-          .container {
-            max-width: 1200px;
-          }
-        `}
-      </style>
-      
-      <Header />
-      <Hero />
-      <Services />
-      <About />
-      <Contact />
-      <Footer />
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />}/>
+        <Route path="/home-insurance" element={<HomeInsurance />}/>
+        <Route path="/auto-insurance" element={<AutoInsurance />}/>
+        <Route path="/life-insurance" element={<LifeInsurance />}/>
+        <Route path="/business-insurance" element={<BusinessInsurance />}/>
+        <Route path="/faq" element={<FAQ />}/>
+        <Route path="/contact" element={<Contact />}/>
+        <Route path="/about" element={<About />}/>
+      </Routes>
+    </BrowserRouter>
   );
 };
 

@@ -6,7 +6,8 @@ const Services = () => {
       icon: 'fas fa-car',
       title: 'Auto Insurance',
       description: 'Comprehensive coverage for your vehicle with competitive rates and excellent customer service.',
-      features: ['Collision Coverage', 'Liability Protection', '24/7 Claims Support']
+      features: ['Collision Coverage', 'Liability Protection', '24/7 Claims Support'],
+      link:['/auto']
     },
     {
       icon: 'fas fa-home',
